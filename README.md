@@ -1,6 +1,8 @@
 
 # ibandla-sUAS
+These links contain the overall parts of the 3D model.
 
+https://drive.google.com/file/d/1Hbl4v6nT4vNImhQswRb2x9zdH8jyNg6k/view?usp=sharing, https://drive.google.com/file/d/1I9d64gGbuErwPn38rXvYNoqlqW3HCYgK/view?usp=sharing, https://drive.google.com/file/d/1IeuKIVgMknNEH1UiEKqxNlXtynhUTAPY/view?usp=sharing, https://drive.google.com/file/d/1T2MZnwFOi0LvZZ8UjH5Qfa-2azI9_n2q/view?usp=sharing, https://drive.google.com/file/d/1XL682Xd-LGImLloGG-a2YcYKtrXY9MU4/view?usp=sharing, https://drive.google.com/file/d/1YS8KQfLLObu4ROSd3ZlBU_UXFSI0lx97/view?usp=sharing, https://drive.google.com/file/d/1xOBU5j8rv1E4bZzooRlZ7H8gJ3S8IiO3/view?usp=sharing
 
 Aircraft Description
 My aircraft is a custom-designed quadplane UAS built from the ground up for the SUAS 2026 competition, combining the vertical agility of a multirotor with the aerodynamic efficiency of a fixed-wing platform. The airframe features a minimum 60" wingspan with wings and tail surfaces constructed from foam board, profiled to a Clark Y airfoil, a classic and well-characterized section with a flat lower surface that simplifies manufacturing while delivering reliable lift characteristics across a wide range of angles of attack. The Clark Y's relatively high camber and gentle stall behavior make it particularly well-suited for a competition aircraft that needs predictable low-speed handling during VTOL transition, where the wing is beginning to generate meaningful lift but the aircraft hasn't yet reached cruise speed. The flat bottom also makes it trivial to cut and sand foam board to profile without complex jigging.
